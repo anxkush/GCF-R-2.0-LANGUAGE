@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  font-family: Arial, Sans-Serif;
+  background-color: #f3f6fb;
+  color: #1e293b;
+}
+
+.page-container{
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 35px 20px;
+}
+
+.header-section{
+  text-align: center;
+   margin-bottom: 40px;
+}
+
+.brand{
+  font-size: 3rem;
+  color: #2563eb;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+.header-section h1{
+  font-weight: bold;
+}
+
+.header-section p{
+  font-size: 20px;
+}
+
+.form-card{
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.form-grid{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px 25px;
+}
+
+.form-group{
+  width: 100%;
+}
+
+.full-width{
+  grid-column: 1 / -1;
+}
+
+.predict-button{
+  width: 100%;
+  padding: 13px;
+  border: none;
+  border-radius: 10px;
+  background-color: #2563eb;
+  color: white;
+  font-size: 18px;
+}
